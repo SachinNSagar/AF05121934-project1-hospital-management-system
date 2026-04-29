@@ -1,2 +1,3 @@
-# AF05121934-project1-hospital-management-system
-Hospital Management System (EHR) is a Java-JDBC and MySQL-based application that streamlines hospital operations like patient records, appointments, billing, and reports. It uses a layered architecture (UI, Service, DAO) to ensure modularity, data integrity, and efficient healthcare management.
+# AF05121934-project1-bank-management-system
+The Bank Management System is a high-performance application built using **Java, JDBC, and MySQL** to streamline core banking operations. It ensures secure transactions, efficient data handling, and real-time processing while showcasing strong object-oriented design and reliable database integration for scalable financial solutions.
+
