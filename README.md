@@ -1,3 +1,3 @@
-# AF05121934-project1-bank-management-system
-The Bank Management System is a high-performance application built using **Java, JDBC, and MySQL** to streamline core banking operations. It ensures secure transactions, efficient data handling, and real-time processing while showcasing strong object-oriented design and reliable database integration for scalable financial solutions.
+# AF05121934-project1-hospital-management-system
+The Hospital Management System is a robust application developed using Java, JDBC, and MySQL to efficiently manage patient records, appointments, and billing. It ensures secure data handling, streamlined operations, and real-time processing while demonstrating strong database integration and scalable healthcare management solutions.
 
